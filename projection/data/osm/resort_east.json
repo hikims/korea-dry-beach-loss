@@ -1,0 +1,632 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T20:14:03Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 359872547,
+  "lat": 37.7040780,
+  "lon": 129.0175529,
+  "tags": {
+    "name": "동명해수욕장",
+    "name:en": "DongMyung Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359874411,
+  "lat": 37.6302946,
+  "lon": 129.0484225,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "옥계 해수욕장",
+    "name:en": "OkGye Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359875006,
+  "lat": 37.6096425,
+  "lon": 129.0684762,
+  "tags": {
+    "name": "도작 해수욕장",
+    "name:en": "DoJak Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359875165,
+  "lat": 37.5942455,
+  "lon": 129.0900160,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "망상 해수욕장",
+    "name:en": "MangSang Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359875337,
+  "lat": 37.5864581,
+  "lon": 129.1017748,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "노봉 해수욕장",
+    "name:en": "NoBong Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359896716,
+  "lat": 37.3889411,
+  "lon": 129.2348931,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "맹방 해수욕장",
+    "name:en": "MaengBang Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359898412,
+  "lat": 37.3196228,
+  "lon": 129.2724870,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "원평 해수욕장",
+    "name:en": "WonPyong Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359898846,
+  "lat": 37.2905597,
+  "lon": 129.3032144,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "용화 해수욕장",
+    "name:en": "YongHwa Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359899152,
+  "lat": 37.2647497,
+  "lon": 129.3273194,
+  "tags": {
+    "name": "신남 해수욕장",
+    "name:en": "Sinnam Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359905119,
+  "lat": 36.8837336,
+  "lon": 129.4164422,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "덕신 해수욕장",
+    "name:en": "DukSin Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359905452,
+  "lat": 36.8426824,
+  "lon": 129.4343808,
+  "tags": {
+    "name": "망양 해수욕장",
+    "name:en": "MangYang Beach",
+    "name:ko": "망양 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359906695,
+  "lat": 36.7527981,
+  "lon": 129.4679578,
+  "tags": {
+    "name": "구산 해수욕장",
+    "name:en": "Gusan Beach",
+    "name:ko": "구산 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359907379,
+  "lat": 36.6759646,
+  "lon": 129.4441484,
+  "tags": {
+    "name": "후포 해수욕장",
+    "name:en": "HuPo Beach",
+    "name:ko": "후포 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359908360,
+  "lat": 36.5689705,
+  "lon": 129.4225791,
+  "tags": {
+    "name": "덕천 해수욕장",
+    "name:en": "DukChun Beach",
+    "name:fr": "Plage DukChun",
+    "name:ko": "덕천 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950762,
+  "lat": 37.5977220,
+  "lon": 129.0820210,
+  "tags": {
+    "name": "망상해수욕장",
+    "name:en": "Mangsang Beach",
+    "name:ko": "망상해수욕장",
+    "name:ko-Latn": "Mangsanghaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950765,
+  "lat": 35.3829316,
+  "lon": 129.3456758,
+  "tags": {
+    "name": "진하해수욕장",
+    "name:en": "Jinha Beach",
+    "name:ko": "진하해수욕장",
+    "name:ko-Latn": "Jinhahaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950776,
+  "lat": 37.4781519,
+  "lon": 129.1595965,
+  "tags": {
+    "name": "추암해수욕장",
+    "name:en": "Chuam Beach",
+    "name:ko": "추암해수욕장",
+    "name:ko-Latn": "Chuamhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950789,
+  "lat": 35.1804605,
+  "lon": 129.2033470,
+  "tags": {
+    "name": "송정해수욕장",
+    "name:en": "Songjeong Beach",
+    "name:ja": "松亭海水浴場",
+    "name:ko": "송정해수욕장",
+    "name:ko-Latn": "Songjeonghaesuyokjang",
+    "natural": "beach",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 368950808,
+  "lat": 37.4084958,
+  "lon": 129.2053505,
+  "tags": {
+    "name": "한재밑해수욕장",
+    "name:en": "Hanjaemit Beach",
+    "name:ko": "한재밑해수욕장",
+    "name:ko-Latn": "Hanjaemithaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950820,
+  "lat": 36.0355571,
+  "lon": 129.3799037,
+  "tags": {
+    "name": "송도해수욕장",
+    "name:el": "Παραλία Σόνγκντο",
+    "name:en": "Songdo Beach",
+    "name:ko": "송도해수욕장",
+    "name:ko-Latn": "Songdohaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950839,
+  "lat": 38.0575693,
+  "lon": 128.6839299,
+  "tags": {
+    "name": "동호해수욕장",
+    "name:en": "Dongho Beach",
+    "name:ko": "동호해수욕장",
+    "name:ko-Latn": "Donghohaesuyokjang",
+    "natural": "beach",
+    "surface": "fine_sand",
+    "wikidata": "Q27341123"
+  }
+},
+{
+  "type": "node",
+  "id": 368950850,
+  "lat": 36.9688104,
+  "lon": 129.4126815,
+  "tags": {
+    "name": "망양해수욕장",
+    "name:en": "Mangyang Beach",
+    "name:ko-Latn": "Mangyanghaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950858,
+  "lat": 37.3905501,
+  "lon": 129.2314907,
+  "tags": {
+    "name": "맹방해수욕장",
+    "name:en": "Maengbang Beach",
+    "name:ja": "孟芳海水浴場",
+    "name:ko": "맹방해수욕장",
+    "name:ko-Latn": "Maengbanghaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950865,
+  "lat": 37.9094238,
+  "lon": 128.8212080,
+  "tags": {
+    "name": "주문진해수욕장",
+    "name:en": "Jumunjin Beach",
+    "name:ja": "注文津海水浴場",
+    "name:ko": "주문진해수욕장",
+    "name:ko-Latn": "Jumunjinhaesuyokjang",
+    "natural": "beach",
+    "surface": "sand",
+    "wikidata": "Q27303383"
+  }
+},
+{
+  "type": "node",
+  "id": 368950908,
+  "lat": 38.4202310,
+  "lon": 128.4640670,
+  "tags": {
+    "name": "반암해수욕장",
+    "name:en": "Banam Beach",
+    "name:ko": "반암해수욕장",
+    "name:ko-Latn": "Banamhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950912,
+  "lat": 35.9920614,
+  "lon": 129.4427782,
+  "tags": {
+    "name": "도구해수욕장",
+    "name:el": "Παραλία Ντόγκου",
+    "name:en": "Dogu Beach",
+    "name:ko": "도구해수욕장",
+    "name:ko-Latn": "Doguhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950945,
+  "lat": 36.3565581,
+  "lon": 129.3884080,
+  "tags": {
+    "name": "강구오포3리해수욕장",
+    "name:en": "Gangguopo 3 Ri Beach",
+    "name:ko": "강구오포3리해수욕장",
+    "name:ko-Latn": "Gangguopo 3 Rihaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 454930139,
+  "lat": 37.1266178,
+  "lon": 129.3712855,
+  "tags": {
+    "name": "나곡해수욕장 (Nagok Beach)",
+    "name:en": "Nagok Beach",
+    "name:ko": "나곡해수욕장",
+    "name:ko-Latn": "Nagokhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 454982272,
+  "lat": 37.3090605,
+  "lon": 129.2890802,
+  "tags": {
+    "name": "문암해수욕장 (Munam Beach)",
+    "name:en": "Munam Beach",
+    "name:ko": "문암해수욕장",
+    "name:ko-Latn": "Munamhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 455022765,
+  "lat": 37.0704188,
+  "lon": 129.4161635,
+  "tags": {
+    "name": "후정해수욕장 (Hujeong Beach)",
+    "name:en": "Hujeong Beach",
+    "name:ko": "후정해수욕장",
+    "name:ko-Latn": "Hujeonghaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 455033473,
+  "lat": 37.1038320,
+  "lon": 129.3765569,
+  "tags": {
+    "name": "부구해수욕장 (Bugu Beach)",
+    "name:en": "Bugu Beach",
+    "name:ko": "부구해수욕장",
+    "name:ko-Latn": "Buguhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 455033917,
+  "lat": 37.1487075,
+  "lon": 129.3622862,
+  "tags": {
+    "name": "고포해수욕장 (Gopo Beach)",
+    "name:en": "Gopo Beach",
+    "name:ko": "고포해수욕장",
+    "name:ko-Latn": "Gopohaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 455033959,
+  "lat": 37.1597349,
+  "lon": 129.3556600,
+  "tags": {
+    "name": "월천해수욕장 (Wolcheon Beach)",
+    "name:en": "Wolcheon Beach",
+    "name:ko": "월천해수욕장",
+    "name:ko-Latn": "Wolcheonhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 455036941,
+  "lat": 37.2266924,
+  "lon": 129.3414379,
+  "tags": {
+    "name": "임원해수욕장 (Imwon Beach)",
+    "name:en": "Imwon Beach",
+    "name:ko": "임원해수욕장",
+    "name:ko-Latn": "Imwonhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 2375891382,
+  "lat": 37.8128204,
+  "lon": 128.8987427,
+  "tags": {
+    "name": "사근진해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 2415516960,
+  "lat": 36.7325020,
+  "lon": 129.4760692,
+  "tags": {
+    "name": "Jiksan-Beach",
+    "name:ko": "Jiksan-Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4630789001,
+  "lat": 38.2595614,
+  "lon": 128.5600530,
+  "tags": {
+    "name": "Cheonjin Beach",
+    "name:ko": "천진해변",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "node",
+  "id": 9100464421,
+  "lat": 35.4714080,
+  "lon": 129.4049603,
+  "tags": {
+    "name": "화암방파제",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 11233277838,
+  "lat": 37.4032408,
+  "lon": 129.2116069,
+  "tags": {
+    "name": "상맹방해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 11250405754,
+  "lat": 37.3624357,
+  "lon": 129.2513058,
+  "tags": {
+    "name": "부남해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 11295568869,
+  "lat": 35.0605975,
+  "lon": 128.8462356,
+  "tags": {
+    "name": "새비지들",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "node",
+  "id": 11295814099,
+  "lat": 35.0632230,
+  "lon": 128.8549343,
+  "tags": {
+    "name": "탕수구미",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 11384967804,
+  "lat": 37.0438604,
+  "lon": 129.4133914,
+  "tags": {
+    "name": "봉평해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 12202059596,
+  "lat": 35.8584020,
+  "lon": 128.6461201,
+  "tags": {
+    "name": "미인명가황제수산",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 12202059597,
+  "lat": 35.8595257,
+  "lon": 128.6462344,
+  "tags": {
+    "name": "민평대구해물탕",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 891352989,
+  "center": {
+    "lat": 35.0888135,
+    "lon": 128.7444274
+  },
+  "tags": {
+    "leisure": "beach_resort",
+    "name": "진해 오션 리조트"
+  }
+},
+{
+  "type": "way",
+  "id": 923574850,
+  "center": {
+    "lat": 38.0874144,
+    "lon": 128.6655308
+  },
+  "tags": {
+    "addr:city": "양양군",
+    "addr:housenumber": "678",
+    "addr:postcode": "25042",
+    "addr:province": "강원특별자치도",
+    "addr:street": "선사유적로",
+    "addr:subdistrict": "오산리",
+    "addr:town": "손양면",
+    "fee": "yes",
+    "leisure": "beach_resort",
+    "name": "쏠비치 양양",
+    "payment:credit_cards": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 923595379,
+  "center": {
+    "lat": 37.4711868,
+    "lon": 129.1638904
+  },
+  "tags": {
+    "leisure": "beach_resort",
+    "name": "쏠비치삼척",
+    "name:en": "Sol Beach Samcheok",
+    "name:ko": "쏠비치삼척"
+  }
+},
+{
+  "type": "way",
+  "id": 975337206,
+  "center": {
+    "lat": 38.3171095,
+    "lon": 128.5309805
+  },
+  "tags": {
+    "leisure": "beach_resort",
+    "name": "오션투유리조트"
+  }
+},
+{
+  "type": "way",
+  "id": 1296942463,
+  "center": {
+    "lat": 38.1104526,
+    "lon": 128.6400089
+  },
+  "tags": {
+    "leisure": "beach_resort",
+    "name": "오션밸리 리조트"
+  }
+}
+
+  ]
+}

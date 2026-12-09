@@ -1,0 +1,12 @@
+{
+  "title": "Dry-beach loss on the east coast of Korea under sea-level rise: code, inputs and model outputs",
+  "upload_type": "software",
+  "description": "Code (C++20/oneTBB computation, Python figure and image-processing scripts), inputs and model outputs for the manuscript 'Conditional projections of dry-beach loss along the east coast of Korea under sea-level rise, and what nourishment, setback lines and coastal structures can change' (M. Kim and Y. Choi, submitted to Ocean & Coastal Management). Code under MIT; derived data and outputs under CC BY 4.0; third-party inputs keep their own terms (LICENSE-DATA.md).",
+  "creators": [
+    {"name": "Kim, Minsoo", "affiliation": "Korea Maritime & Ocean University"},
+    {"name": "Choi, Yeontaek", "affiliation": "National Institute for Mathematical Sciences"}
+  ],
+  "license": "MIT",
+  "keywords": ["coastal erosion", "sea-level rise", "shoreline model", "beach nourishment", "setback lines", "Sentinel-2", "Korea"],
+  "access_right": "open"
+}

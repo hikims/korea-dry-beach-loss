@@ -1,0 +1,15 @@
+# Python: figures, data download and satellite image processing (the model runs are C++)
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.9
+pandas>=2.2
+requests>=2.31
+rasterio>=1.4
+pyproj>=3.6
+shapely>=2.0
+scikit-image>=0.24
+pystac-client>=0.8
+planetary-computer>=1.0
+pillow>=10
+# only for cpp/tests/check_*.py (comparison with the archived Python implementation)
+numba>=0.60

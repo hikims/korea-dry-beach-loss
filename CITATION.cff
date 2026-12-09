@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the archived release."
+title: "Dry-beach loss on the east coast of Korea under sea-level rise: code, inputs and model outputs"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Minsoo
+    affiliation: "Major of Data Science, Korea Maritime & Ocean University"
+  - family-names: Choi
+    given-names: Yeontaek
+    affiliation: "Department of Fundamental Research on Public Agenda, National Institute for Mathematical Sciences"
+license: MIT
+repository-code: "https://github.com/hikims/korea-dry-beach-loss"
+version: "1.0.0"
+date-released: "2026-12-09"
+keywords:
+  - coastal erosion
+  - sea-level rise
+  - shoreline model
+  - beach nourishment
+  - Sentinel-2
+  - Korea
