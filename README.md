@@ -1,5 +1,7 @@
 # Dry-beach loss on the east coast of Korea under sea-level rise
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25012991.svg)](https://doi.org/10.5281/zenodo.25012991)
+
 Code, inputs and model outputs for the manuscript
 
 > M. Kim and Y. Choi, *Conditional projections of dry-beach loss along the east coast of Korea under sea-level rise,
@@ -79,4 +81,6 @@ Open-Meteo marine API (no key).
 ## Licence and citation
 
 Code: MIT (`LICENSE`). Derived data and outputs: CC BY 4.0; third-party inputs keep their terms (`LICENSE-DATA.md`).
-Please cite the archived release (DOI in `CITATION.cff` and on the Zenodo record).
+Please cite the archived release: M. Kim and Y. Choi (2026), *Dry-beach loss on the east coast of Korea under
+sea-level rise: code, inputs and model outputs*, v1.0.0, Zenodo, https://doi.org/10.5281/zenodo.25012991
+(all versions: https://doi.org/10.5281/zenodo.25012990).
