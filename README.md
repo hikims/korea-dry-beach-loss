@@ -48,8 +48,10 @@ cd paper && python make_paper_figures.py
 ```
 
 The executables find the project folder from the working directory (or `COAST_ROOT`). The whole chain took about
-45 minutes on a 192-thread Linux server, the `projection` stage about 15 minutes. Results are deterministic: the
-outputs compared between that server (gcc) and macOS (clang) were byte-identical.
+45 minutes on a 192-thread Linux server, the `projection` stage about 15 minutes. Results are deterministic. Rerunning the
+`projection` stage on macOS (clang, 32 cores) reproduced the committed outputs of the Linux server (gcc) byte for byte,
+except five files (`reg_vuln.json`, `figdata_reg.json`, `salient_*`) that differ in the last floating-point digits
+(at most 1e-11 relative), which change no reported number.
 
 ## What is included and what is regenerated
 
