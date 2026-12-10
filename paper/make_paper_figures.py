@@ -174,7 +174,7 @@ def fig2():
     cx.plot(K, [k["cal_rmse_rot"] for k in ks], "o-", color=BLUE, ms=3, lw=1.0, label="calibration")
     cx.plot(K, [k["val_rmse_rot"] for k in ks], "s-", color=RED, ms=3, lw=1.0, label="blind")
     cx.set_xscale("log"); cx.set_ylim(0, 20)
-    cx.text(0.28, 0.6, "textbook", ha="center", va="bottom", fontsize=7, color=GREY, rotation=90)
+    cx.text(0.28, 1.0, "usual $K$", ha="center", va="bottom", fontsize=7, color=GREY, rotation=90)
     cx.set_xlabel("transport coefficient $K$"); cx.set_ylabel("rotation RMSE (m)")
     cx.legend(loc="upper left", fontsize=7.5)
     label(cx, "c", x=-0.24)
